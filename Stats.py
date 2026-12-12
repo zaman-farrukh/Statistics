@@ -49,6 +49,10 @@ print("Median with even numbers", np.median(median_array))
 # MODE: The number appears in the dataset most frequently
 print(f"Mode: {statistics.mode(median_array)}")
 
+# STANDARD DEVIATION: It measures how spread out your numbers are from the mean (average)
+player_a = np.array([48, 50, 52])
+player_b = np.array([0, 50, 100])
 
-
+print('************************************************')
+print("Player A => Mean: ", np.mean(player_a), '| standard Deviation: ', round(np.std(player_a), 2))
 
